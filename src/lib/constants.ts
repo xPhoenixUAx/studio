@@ -1,5 +1,4 @@
 import {
-  Ant,
   Bird,
   Bug,
   Fish,
@@ -10,8 +9,6 @@ import {
   Mouse,
   Rabbit,
   Snail,
-  Snake,
-  Spider,
   Squirrel,
   Map,
   HelpCircle,
@@ -59,13 +56,13 @@ export const WILDLIFE_SERVICES: { name: string; icon: LucideIcon }[] = [
   { name: 'Opossums', icon: Rabbit }, // No opossum icon
   { name: 'Skunks', icon: Rabbit }, // No skunk icon
   { name: 'Birds', icon: Bird },
-  { name: 'Snakes', icon: Snake },
+  { name: 'Snakes', icon: Bug }, // No snake icon
   { name: 'Moles', icon: Snail }, // No mole icon
 ];
 
 export const PEST_SERVICES: { name: string; icon: LucideIcon }[] = [
-  { name: 'Ants', icon: Ant },
-  { name: 'Spiders', icon: Spider },
+  { name: 'Ants', icon: Bug },
+  { name: 'Spiders', icon: Bug },
   { name: 'Cockroaches', icon: Bug },
   { name: 'Crickets', icon: Bug },
   { name: 'Mice', icon: Mouse },
@@ -90,7 +87,7 @@ export const REVIEWS = [
     name: 'Mike R.',
     location: 'Oakwood',
     comment:
-      'Had a serious ant problem that other companies couldn\'t fix. GreenShield came in, used their eco-friendly treatment, and the ants were gone in a day. Fair price and great service.',
+      "Had a serious ant problem that other companies couldn't fix. GreenShield came in, used their eco-friendly treatment, and the ants were gone in a day. Fair price and great service.",
     avatarId: 'avatar-3',
   },
   {
