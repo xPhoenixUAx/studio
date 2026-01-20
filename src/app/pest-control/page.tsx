@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { ArrowRight, ShieldAlert, Microscope, Spray, ShieldCheck, Bug } from 'lucide-react';
+import { ArrowRight, ShieldAlert, Microscope, SprayCan, ShieldCheck, Bug } from 'lucide-react';
 import type { Metadata } from 'next';
 
 import { Button } from '@/components/ui/button';
@@ -36,7 +36,7 @@ export default function PestControlPage() {
       description: 'We pinpoint the exact type of pest and the source of the infestation.'
     },
     {
-      icon: <Spray className="w-8 h-8 text-primary" />,
+      icon: <SprayCan className="w-8 h-8 text-primary" />,
       title: 'Treat',
       description: 'We apply targeted, family-safe treatments to eliminate the pest population.'
     },
